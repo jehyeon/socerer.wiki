@@ -7,13 +7,13 @@
 
 ## Schedule
 - 프로토 타입 (~ 21.7)
-  p2p 멀티 구현, 게임 플레이는 가능하도록
+  - p2p 멀티 구현, 게임 플레이는 가능하도록
 - 1차 개발 완료 (~ 21.8)
-  스팀 출시, 프로토타입에서 버그 수정 및 완성도 높이기
+  - 스팀 출시, 프로토타입에서 버그 수정 및 완성도 높이기
 - 2차 개발 완료 (~ 21.12)
-  유지 보수 및 서버 확장, 실제 서비스
+  - 유지 보수 및 서버 확장, 실제 서비스
 
 ## References
-+ 위자드 오브 레전드 (Wizard of Legend)
-+ WoW : Warlock
-+ 겟앰프드 GetAmped 
++ Wizard of Legend
++ Warcraft3 : Warlock 
++ GetAmped
